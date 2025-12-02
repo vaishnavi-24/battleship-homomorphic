@@ -4,8 +4,6 @@ from phe import paillier
 
 
 class Ship:
-    """Represents a ship with its size, positions, and hit tracking."""
-    
     def __init__(self, name, size):
         self.name = name
         self.size = size
@@ -294,7 +292,7 @@ class BattleshipGame:
         if result == 'HIT':
             print(f"*** HIT at ({row}, {col})! ***")
             if hit_ship and hit_ship.is_sunk():
-                print(f"🚢 {self.opponent.name}'s {hit_ship.name} has been SUNK!")
+                print(f"{self.opponent.name}'s {hit_ship.name} has been SUNK!")
         else:
             print(f"--- MISS at ({row}, {col}) ---")
         
@@ -321,9 +319,9 @@ class BattleshipGame:
         
         # Display winner
         print(f"\n{'='*50}")
-        print(f"🏆 GAME OVER! 🏆")
+        print(f" GAME OVER! ")
         print(f"{'='*50}")
-        print(f"\n🎉 {self.current_player.name} WINS! 🎉")
+        print(f"\n{self.current_player.name} WINS! ")
         print(f"\nTotal turns: {self.turn_count}")
         print(f"Average turns per player: {self.turn_count / 2:. 1f}")
         
